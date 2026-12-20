@@ -9,7 +9,8 @@ body{font-size:18px}html{scroll-behavior:auto}.topbar,.page-shell{max-width:1232
 .sf-media .hero-cover img{height:auto;width:100%;display:block;border-radius:6px}
 #watch{display:block;width:100%;position:relative;overflow:hidden;padding:0;border:0;border-radius:8px;cursor:pointer;font:inherit;color:white;background:#12392f}
 #watch img{display:block;width:100%;height:auto}
-#watch span{position:absolute;inset:0;display:flex;align-items:end;gap:10px;padding:clamp(8px,1.2vw,16px);font-size:clamp(16px,1.7vw,20px);font-weight:700;line-height:38px;background:linear-gradient(transparent 45%,#041d1af0)}
+.sf .sf-film #watch span{position:absolute;inset:0;width:auto;white-space:nowrap;display:flex;align-items:end;gap:10px;padding:clamp(8px,1.2vw,16px);font-size:clamp(16px,1.7vw,20px);font-weight:700;line-height:38px;background:linear-gradient(transparent 45%,#041d1af0)}
+#watch svg{flex:none}
 #watch small{background:#001c19b8;border-radius:5px;padding:0 7px;margin:5px 0 5px auto;line-height:28px;font-size:15px}
 #watch:hover circle,#watch:focus-visible circle{fill:white}
 .sf-film video{border-radius:8px;box-shadow:none}
