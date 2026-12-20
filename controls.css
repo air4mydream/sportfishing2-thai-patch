@@ -18,7 +18,7 @@
 #pad .pull .cap{animation:pull2 .85s ease-in-out infinite alternate}
 #pad .wind .cap{animation:wind2 1.2s linear infinite}
 #pad .down .tap,#pad .down .cap{animation:press .85s alternate infinite}
-#pad .wind .turn{transform-origin:459px 269px;animation:spin2 1.2s infinite linear}
+#pad .wind .turn{transform-origin:0 0;animation:spin2 1.2s infinite linear}
 @keyframes pull2{to{transform:translateY(20px)}}@keyframes wind2{from{transform:rotate(0deg) translateX(14px) rotate(0deg)}to{transform:rotate(360deg) translateX(14px) rotate(-360deg)}}@keyframes spin2{to{transform:rotate(360deg)}}
 #keys{margin-top:10%}.sf #watch span{top:auto;left:6%;bottom:7%;transform:none;line-height:54px;width:58px}.sf #watch img,.sf .intro video{aspect-ratio:4/3}
 @media(max-width:520px){.sf #padtitle{font-size:16px}.switchpad{font-size:12px;padding:5px 7px}#keys{margin-top:12px}}
@@ -30,3 +30,31 @@
 .sources button{background:#e1eee5;border:1px solid #96baa2;border-radius:9px;color:#164939;padding:11px 19px}
 .checks{margin:15px 0;font-size:15px}.checks summary{cursor:pointer}.checks code{overflow-wrap:anywhere}
 @media(max-width:760px){.sources{flex-direction:column;align-items:start;padding:15px}}
+/* Simple Outline */
+.sf .rig #pad.outline{filter:none;background:white;border-radius:12px;padding:6px;box-sizing:border-box}
+
+#pad.outline text{fill:#182733!important;stroke:none;text-anchor:middle;font-family:Arial,sans-serif;font-weight:700;pointer-events:none}
+#pad.outline .arrow,#pad.outline .turn{opacity:0}
+#pad.outline .pull .arrow,#pad.outline .wind .turn,#pad.outline .lit .turn{opacity:1}
+#pad.outline .lit .tap{filter:none!important}
+#pad.outline .on .surface,#pad.outline .lit .surface,#pad.outline .pressed-dir path,#pad.outline #pad-pad .on path{fill:#ff7900!important}
+#pad.outline .on .cap circle:nth-child(2),#pad.outline .lit .cap circle:nth-child(2){stroke:white}
+#pad.outline .face-key .halo{filter:none!important;stroke:#ff7900!important;opacity:0;pointer-events:none}
+#pad.outline .face-key.lit .halo,#pad.outline .face-key.on .halo{opacity:1;animation:none}
+#pad.outline .face-key .tap{transform-origin:0 0}
+#pad.outline [role=button]:focus-visible{outline:3px solid #ff7900;outline-offset:4px}
+#pad.outline .tap{pointer-events:none}
+#pad.outline .pressed-dir{transform:translateY(4px)}
+#pad.outline .face-key:hover>circle:first-child{stroke:#ff7900}
+
+#pad.outline text:not(.xletter){animation:none}
+#pad.outline text[font-size="19"]{font-size:19px}
+#pad.outline text[font-size="23"]{font-size:23px}
+#pad.outline text[font-size="15"]{font-size:15px}
+#pad.outline text[font-size="12"]{font-size:12px}
+#pad.outline.xbox .xletter{fill:#182733!important}
+#pad.outline .face-key.on .tap{animation:outline-tap .65s ease-in-out alternate infinite}
+#pad.outline #pad-pad .on{animation:outline-dir .65s ease-in-out alternate infinite}
+@keyframes outline-tap{to{transform:scale(.82)}}
+@keyframes outline-dir{to{transform:translateY(5px)}}
+

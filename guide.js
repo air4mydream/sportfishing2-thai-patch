@@ -43,7 +43,7 @@ $('#togglekeys').onclick=()=>{
  xbox=!xbox;pad.classList.toggle('xbox',xbox)
  $('#togglekeys').textContent=xbox?'แสดงปุ่ม PlayStation':'แสดงปุ่ม XInput'
  $('#padtitle').textContent=xbox?'จอย XInput':'จอย PlayStation'
- for(let n of ['LT','RT','LB','RB','Back'])(n==='Back'?pad.querySelector('text[x="320"]'):map['2'+n].querySelector('text')).textContent=(xbox?n:labels[n]).toUpperCase()
+ for(let n of ['LT','RT','LB','RB','Back'])(map['2'+n].querySelector('text')).textContent=(xbox?n:labels[n]).toUpperCase()
  show(activeRow)
 }
 ;['Esc F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12','~ 1 2 3 4 5 6 7 8 9 0 - + ⌫','Tab Q W E R T Y U I O P [ ]','Caps A S D F G H J K L : Enter','Shift Z X C V B N M , . / Shift','Ctrl Win Alt Space Alt Fn Menu'].forEach((row,i)=>{
